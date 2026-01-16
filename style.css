@@ -1,0 +1,20 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.quiz-box {
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 300px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 5px 10px;
+}
+
+#hasil {
+    margin-top: 10px;
+    font-weight: bold;
+}
